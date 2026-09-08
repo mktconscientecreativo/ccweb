@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-display: 'Outfit', 'Plus Jakarta Sans', sans-serif;
+
+  --color-brand-obsidian: #06020c;
+  --color-brand-deep: #0e061c;
+  --color-brand-surface: #15092a;
+  --color-brand-card: #1d0e38;
+  --color-brand-border: #31185b;
+  --color-brand-purple: #7c3aed;
+  --color-brand-purple-bright: #9333ea;
+  --color-brand-purple-light: #a855f7;
+  --color-brand-gold: #d4af37;
+  --color-brand-gold-bright: #f2cf66;
+  --color-brand-gold-dark: #9c7b1b;
+}
+
+html {
+  font-family: var(--font-sans);
+  background-color: #06020c;
+  color: #f3f0fa;
+  scroll-behavior: smooth;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0414;
+}
+::-webkit-scrollbar-thumb {
+  background: #2b1350;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #492085;
+}
+
+/* Metallic gold gradient text */
+.text-gold-gradient {
+  background: linear-gradient(135deg, #FDE68A 0%, #D4AF37 50%, #B48819 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Purple glowing ambient backgrounds */
+.bg-purple-radial-glow {
+  background: radial-gradient(circle at 50% 0%, rgba(124, 58, 237, 0.18) 0%, rgba(14, 6, 28, 0) 70%);
+}
+
+.bg-gold-radial-glow {
+  background: radial-gradient(circle at 50% 50%, rgba(212, 175, 55, 0.08) 0%, rgba(14, 6, 28, 0) 70%);
+}
+

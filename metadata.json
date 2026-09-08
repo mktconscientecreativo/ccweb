@@ -1,0 +1,6 @@
+{
+  "name": "Consciente Creativo",
+  "description": "Agencia integral de producción de eventos corporativos, soluciones audiovisuales, streaming, ferias y experiencias de marca.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
