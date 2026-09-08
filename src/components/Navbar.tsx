@@ -21,7 +21,7 @@ export default function Navbar({ onOpenQuote }: NavbarProps) {
   const navLinks = [
     { label: 'Servicios', href: '#servicios' },
     { label: 'Por Qué Elegirnos', href: '#por-que-elegirnos' },
-    { label: 'Proyectos & Producción', href: '#proyectos' },
+    { label: 'Tipos de Proyectos', href: '#proyectos' },
     { label: 'Proceso', href: '#proceso' },
     { label: 'Contacto', href: '#contacto' },
   ];

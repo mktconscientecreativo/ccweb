@@ -12,7 +12,7 @@ export default function ProductionShowcase({ onOpenQuote }: ProductionShowcasePr
   const [selectedProject, setSelectedProject] = useState<ProjectShowcase | null>(null);
 
   const filterOptions = [
-    { id: 'todos', label: 'Todos los Proyectos' },
+    { id: 'todos', label: 'Todos los Formatos' },
     { id: 'eventos', label: 'Conferencias & Eventos' },
     { id: 'audiovisual', label: 'Audiovisual & Streaming' },
     { id: 'stands', label: 'Ferias & Stands' },
@@ -34,15 +34,15 @@ export default function ProductionShowcase({ onOpenQuote }: ProductionShowcasePr
           <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-[#180d2e] border border-[#361863] mb-4">
             <Sparkles className="w-3.5 h-3.5 text-[#f2cf66]" />
             <span className="text-xs font-semibold text-[#f2cf66] tracking-wider uppercase">
-              Capacidad & Nivel de Producción
+              Capacidades & Formatos
             </span>
           </div>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight mb-5 font-display">
-            Grandes momentos desarrollados con{' '}
-            <span className="text-gold-gradient">excelencia y rigor</span>
+            Tipos de proyectos que{' '}
+            <span className="text-gold-gradient">podemos desarrollar</span>
           </h2>
           <p className="text-slate-300 text-base sm:text-lg leading-relaxed">
-            Una muestra de producciones corporativas, despliegues audiovisuales de alta precisión, escenarios y stands feriales ejecutados con total compromiso.
+            Conoce los formatos y modalidades de eventos corporativos, coberturas audiovisuales, stands y experiencias de marca que diseñamos y producimos a medida de tus objetivos.
           </p>
         </div>
 
@@ -106,7 +106,7 @@ export default function ProductionShowcase({ onOpenQuote }: ProductionShowcasePr
                 <div className="pt-3 border-t border-[#230f40] flex items-center justify-between text-xs text-slate-400">
                   <span className="truncate pr-2 font-medium text-[#d4af37]">{project.specs}</span>
                   <span className="text-slate-300 font-semibold group-hover:translate-x-1 transition-transform flex items-center">
-                    Ver más <ArrowRight className="w-3 h-3 ml-1" />
+                    Ver formato <ArrowRight className="w-3 h-3 ml-1" />
                   </span>
                 </div>
               </div>
@@ -153,7 +153,7 @@ export default function ProductionShowcase({ onOpenQuote }: ProductionShowcasePr
 
                   <div className="p-4 rounded-xl bg-[#180c30] border border-[#2e1554] mb-6">
                     <p className="text-xs font-semibold uppercase tracking-wider text-[#d4af37] mb-1">
-                      Ficha Técnica & Alcance
+                      Ficha del Formato & Alcance
                     </p>
                     <p className="text-sm font-semibold text-white">
                       {selectedProject.specs}
@@ -162,7 +162,7 @@ export default function ProductionShowcase({ onOpenQuote }: ProductionShowcasePr
 
                   <div className="mb-8">
                     <h4 className="text-sm font-bold uppercase tracking-wider text-slate-400 mb-3">
-                      Aspectos Clave Desarrollados
+                      Servicios y Capacidades Incluidas
                     </h4>
                     <div className="space-y-2">
                       {selectedProject.highlights.map((hl, idx) => (
@@ -182,11 +182,11 @@ export default function ProductionShowcase({ onOpenQuote }: ProductionShowcasePr
                       onClick={() => {
                         const title = selectedProject.title;
                         setSelectedProject(null);
-                        onOpenQuote(`Proyecto similar a: ${title}`);
+                        onOpenQuote(`Cotización para: ${title}`);
                       }}
                       className="w-full sm:w-auto px-6 py-3 text-sm font-bold text-slate-950 bg-gradient-to-r from-[#FDE68A] via-[#D4AF37] to-[#C29D29] rounded-xl shadow-lg flex items-center justify-center space-x-2 cursor-pointer"
                     >
-                      <span>Cotizar un proyecto similar</span>
+                      <span>Cotizar este formato de proyecto</span>
                       <ArrowRight className="w-4 h-4" />
                     </button>
                     <button

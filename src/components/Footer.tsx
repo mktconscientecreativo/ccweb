@@ -79,7 +79,7 @@ export default function Footer({ onOpenQuote }: FooterProps) {
               </li>
               <li>
                 <a href="#proyectos" className="hover:text-[#f2cf66] transition-colors">
-                  Proyectos & Producción
+                  Tipos de Proyectos
                 </a>
               </li>
               <li>
