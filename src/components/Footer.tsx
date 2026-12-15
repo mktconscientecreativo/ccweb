@@ -1,5 +1,6 @@
-import { Instagram, Mail, MessageCircle, ArrowUp } from 'lucide-react';
+import { Mail, ArrowUp } from 'lucide-react';
 import { BRAND_INFO } from '../data/brandData';
+import { WhatsAppBrandIcon, InstagramBrandIcon } from './PremiumIcons';
 
 interface FooterProps {
   onOpenQuote: () => void;
@@ -11,8 +12,20 @@ export default function Footer({ onOpenQuote }: FooterProps) {
   };
 
   return (
-    <footer className="bg-[#05020a] border-t border-[#240e3f] pt-16 pb-12 relative text-slate-400 text-sm">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <footer className="relative z-10 bg-[#170c3d]/95 border-t border-[#3e2287] pt-16 pb-12 text-slate-300 text-sm overflow-hidden">
+      <div
+        aria-hidden="true"
+        className="absolute top-0 inset-x-0 h-px bg-gradient-to-r from-transparent via-[#d4af37]/50 to-transparent pointer-events-none"
+      />
+      <div
+        aria-hidden="true"
+        className="absolute -top-24 left-1/2 -translate-x-1/2 w-[640px] h-[180px] rounded-full pointer-events-none"
+        style={{
+          background:
+            'radial-gradient(ellipse at center, rgba(139, 92, 246, 0.2) 0%, transparent 70%)',
+        }}
+      />
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 mb-12">
           {/* Col 1: Brand & Logo */}
           <div className="lg:col-span-2 space-y-4">
@@ -110,7 +123,7 @@ export default function Footer({ onOpenQuote }: FooterProps) {
                 rel="noopener noreferrer"
                 className="flex items-center space-x-2 text-emerald-400 hover:text-emerald-300 transition-colors"
               >
-                <MessageCircle className="w-4 h-4 shrink-0" />
+                <WhatsAppBrandIcon className="w-4 h-4 shrink-0" />
                 <span>{BRAND_INFO.whatsappNumber}</span>
               </a>
 
@@ -134,9 +147,9 @@ export default function Footer({ onOpenQuote }: FooterProps) {
                 href={BRAND_INFO.instagramUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center space-x-2 text-pink-400 hover:text-pink-300 transition-colors pt-1"
+                className="flex items-center space-x-2 text-pink-300 hover:text-pink-200 transition-colors pt-1"
               >
-                <Instagram className="w-4 h-4 shrink-0" />
+                <InstagramBrandIcon className="w-4 h-4 shrink-0" />
                 <span>{BRAND_INFO.instagramHandle}</span>
               </a>
             </div>
